@@ -1,0 +1,7 @@
+node_modules/
+logs/
+allure-results/
+allure-report/
+test-results/
+coverage/
+npm-debug.log*
