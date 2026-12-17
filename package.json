@@ -6,7 +6,7 @@
   "scripts": {
     "test": "wdio run ./wdio.conf.js",
     "test:smoke": "wdio run ./wdio.conf.js --spec ./tests/specs/app-launch.spec.js",
-    "appium:driver:install": "appium driver install --source=npm --package=appium-uiautomator2-driver@10.8.6 uiautomator2"
+    "appium:driver:install": "appium driver install --source=npm appium-uiautomator2-driver@10.8.6"
   },
   "engines": {
     "node": ">=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1"
@@ -18,6 +18,7 @@
     "@wdio/mocha-framework": "10.2.0",
     "@wdio/spec-reporter": "10.2.0",
     "appium": "4.1.0",
+    "appium-uiautomator2-driver": "^10.8.6",
     "mocha": "12.0.3"
   }
 }
